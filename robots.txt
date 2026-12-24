@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kbgithubacc.github.io/unlimitedtranscribe-support/sitemap.xml

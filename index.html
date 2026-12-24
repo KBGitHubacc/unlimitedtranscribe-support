@@ -1,132 +1,245 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>UnlimitedTranscribe Support</title>
-  <meta name="description" content="Support, privacy, and terms information for UnlimitedTranscribe.">
-  <style>
-    :root {
-      color-scheme: light dark;
-      --bg: Canvas;
-      --fg: CanvasText;
-      --muted: color-mix(in srgb, CanvasText 68%, Canvas 32%);
-      --border: color-mix(in srgb, CanvasText 18%, Canvas 82%);
-      --accent: #0a84ff;
-      --panel: color-mix(in srgb, Canvas 94%, CanvasText 6%);
-    }
-
-    body {
-      margin: 0;
-      font: 16px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: var(--bg);
-      color: var(--fg);
-    }
-
-    main {
-      max-width: 820px;
-      margin: 0 auto;
-      padding: 48px 20px 64px;
-    }
-
-    header {
-      margin-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 24px;
-    }
-
-    h1 {
-      font-size: clamp(2rem, 5vw, 3rem);
-      line-height: 1.1;
-      margin: 0 0 12px;
-    }
-
-    h2 {
-      margin-top: 32px;
-      font-size: 1.35rem;
-    }
-
-    p, li {
-      color: var(--muted);
-    }
-
-    a {
-      color: var(--accent);
-    }
-
-    .panel {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 18px;
-      margin: 18px 0;
-    }
-
-    .links {
-      display: grid;
-      gap: 12px;
-      margin-top: 16px;
-    }
-
-    .links a {
-      display: block;
-      padding: 14px 16px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      text-decoration: none;
-      color: var(--fg);
-      background: var(--panel);
-    }
-
-    footer {
-      margin-top: 48px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.95rem;
-    }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>UnlimitedTranscribe: turn an hour of talking into something you can read</title>
+<meta name="description" content="UnlimitedTranscribe writes down lectures, interviews and meetings on your iPhone or Mac, and translates them. Choose on-device, and the audio never leaves it.">
+<link rel="canonical" href="https://kbgithubacc.github.io/unlimitedtranscribe-support/">
+<meta name="apple-itunes-app" content="app-id=6758269269">
+<meta name="theme-color" content="#1B57B4">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="UnlimitedTranscribe">
+<meta property="og:title" content="Turn an hour of talking into something you can read">
+<meta property="og:description" content="UnlimitedTranscribe writes down lectures, interviews and meetings on your iPhone or Mac, and translates them.">
+<meta property="og:url" content="https://kbgithubacc.github.io/unlimitedtranscribe-support/">
+<meta property="og:image" content="https://kbgithubacc.github.io/unlimitedtranscribe-support/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A cherry branch in bloom against a blue morning sky, with the words: Turn an hour of talking into something you can read.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="img/icon-96.png" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="js/page.js" onerror="document.documentElement.classList.remove('js')"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "UnlimitedTranscribe",
+  "description": "UnlimitedTranscribe writes down lectures, interviews and meetings on your iPhone or Mac, and translates them.",
+  "url": "https://kbgithubacc.github.io/unlimitedtranscribe-support/",
+  "image": "https://kbgithubacc.github.io/unlimitedtranscribe-support/img/og.png",
+  "applicationCategory": "Transcription and translation",
+  "operatingSystem": "iOS 27, macOS 27",
+  "downloadUrl": "https://apps.apple.com/app/apple-store/id6758269269?pt=247187&ct=website&mt=8",
+  "offers": [
+    { "@type": "Offer", "name": "Download", "price": "0", "priceCurrency": "USD" },
+    { "@type": "Offer", "name": "Pro, one month", "price": "1.99", "priceCurrency": "USD" }
+  ]
+}
+</script>
 </head>
 <body>
-  <main>
-    <header>
-      <h1>UnlimitedTranscribe Support</h1>
-      <p>UnlimitedTranscribe is an Apple-platform transcription app for iPhone, iPad, and Mac.</p>
-    </header>
+<a class="skip" href="#main">Skip to the content</a>
 
-    <section>
-      <h2>Contact Support</h2>
-      <div class="panel">
-        <p>For support, questions, bug reports, billing questions, privacy requests, or account-related help, contact:</p>
-        <p><a href="mailto:support@krisz.co.uk">support@krisz.co.uk</a></p>
+<header class="top">
+  <a class="brand" href="./"><img src="img/icon-96.png" width="40" height="40" alt="">UnlimitedTranscribe</a>
+  <nav aria-label="Main">
+    <a class="wide-only" href="#three-texts">Three texts</a>
+    <a class="wide-only" href="#privacy">Privacy</a>
+    <a class="wide-only" href="#price">Price</a>
+    <a href="support.html">Support</a>
+    <a class="label" href="https://apps.apple.com/app/apple-store/id6758269269?pt=247187&amp;ct=website&amp;mt=8"><span>App Store</span></a>
+  </nav>
+</header>
+
+<main id="main">
+
+<section class="hero" aria-labelledby="promise">
+  <div class="print">
+    <div class="hero-text">
+      <h1 id="promise"><span class="ln"><span>Turn <span class="talk">an hour </span></span><span class="talk">of talking </span></span><span class="ln">into something </span><span class="ln">you can read</span></h1>
+      <p class="promise">UnlimitedTranscribe writes down lectures, interviews and meetings on your iPhone or&nbsp;Mac, and translates them. <span>Choose on-device, and the audio never leaves&nbsp;it.</span></p>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6758269269?pt=247187&amp;ct=website&amp;mt=8"><img src="img/badge-ios.svg" width="144" height="48" alt="Download on the App Store"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6758269269?pt=247187&amp;ct=website-mac&amp;mt=8"><img src="img/badge-mac.svg" width="187" height="48" alt="Download on the Mac App Store"></a>
+        <p class="terms">Free download. Transcribing needs&nbsp;Pro: 7&nbsp;days&nbsp;free, then $1.99&nbsp;a&nbsp;month in the&nbsp;US.</p>
       </div>
-      <p>Please include your device type, operating system version, app version, and a short description of the problem. Do not send API keys, full transcripts, private audio, or other sensitive content unless support specifically asks for a limited sample.</p>
-    </section>
+    </div>
+    <canvas class="hero-art" aria-hidden="true"></canvas>
+    <i class="tip" aria-hidden="true"></i>
+    <img class="hero-still" src="img/twig.svg" width="760" height="250" alt="" loading="lazy">
+  </div>
+  <div class="player" role="group" aria-label="Demo recording">
+    <div class="track">
+      <input class="seek" type="range" min="0" max="31" step="1" value="31" aria-label="Position in the demo recording">
+      <i class="rail" aria-hidden="true"></i><i class="heard" aria-hidden="true"></i><i class="thumb" aria-hidden="true"></i>
+    </div>
+    <button class="play" type="button" aria-label="Play the demo recording"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="disc" d="M31 1 51 6 62 22 60 45 45 60 23 62 6 50 2 27 12 9Z"/><path class="i-play" d="M25 17 48 32 26 48Z"/><path class="i-pause" d="M21 18 29 17 29 47 21 47ZM36 17 44 18 43 47 35 47Z"/></svg></button>
+    <ol class="lines">
+      <li data-t="0"><time>00:00.00</time><p lang="fr">Bonjour à toutes et à tous, et merci d’être venu ce&nbsp;soir.</p><p>Hello everyone, and thank you for coming tonight.</p></li>
+      <li data-t="3.56"><time>00:03.56</time><p lang="fr">Je vais vous raconter comment un petit groupe de voisins a transformé un terrain abandonné en jardin partagé.</p><p>I’m going to tell you how a small group of neighbors turned an abandoned lot into a shared garden.</p></li>
+      <li data-t="9.42"><time>00:09.42</time><p lang="fr">Cette histoire est inventée, mais les questions qu’elle pose sont bien réelles.</p><p>This story is made up, but the questions it raises are very real.</p></li>
+      <li data-t="13.62"><time>00:13.62</time><p lang="fr">Tout commence derrière une ancienne gare.</p><p>Everything starts behind an old railway station.</p></li>
+      <li data-t="16.64" class="on"><time>00:16.64</time><p lang="fr">Le terrain est long, étroit, couvert de ronces et de vieux pneus.</p><p>The ground is long, narrow, covered with brambles and old tires.</p></li>
+      <li data-t="20.36"><time>00:20.36</time><p lang="fr">Personne ne s’en occupe depuis 15&nbsp;ans.</p><p>No one has taken care of it for 15&nbsp;years.</p></li>
+      <li data-t="22.6"><time>00:22.60</time><p lang="fr">Un matin de février, une voisine s’arrête devant la grille et remarque un cerisier en fleur au milieu des déchets.</p><p>One February morning, a neighbor stops in front of the gate and notices a blossoming cherry tree in the middle of the trash.</p></li>
+    </ol>
+    <p class="note">The first 31&nbsp;seconds of an invented 11-minute recording, without sound here. The branch is drawn from its real loudness.</p>
+  </div>
+</section>
 
-    <section>
-      <h2>Common Support Topics</h2>
-      <ul>
-        <li><strong>OpenAI API key:</strong> If you use your own OpenAI API key, it is stored on your device using Apple Keychain. You are responsible for OpenAI usage and billing on your OpenAI account.</li>
-        <li><strong>Subscriptions:</strong> App access subscriptions are purchased and managed through Apple. You can manage or cancel subscriptions in your Apple ID subscription settings.</li>
-        <li><strong>Restore purchases:</strong> If a purchase or subscription is not visible in the app, use the restore purchases option in the app or contact support.</li>
-        <li><strong>Local transcription:</strong> Some versions of the app may support local Whisper-based transcription. Local model downloads may be large and may require network access.</li>
-        <li><strong>Deleting data:</strong> You can delete jobs, transcripts, temporary files, and your saved API key from inside the app where those controls are available.</li>
-        <li><strong>Accuracy:</strong> Transcription and translation can contain mistakes. Review important output before relying on it.</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Useful Links</h2>
-      <div class="links">
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="terms.html">Terms of Use</a>
-        <a href="https://support.apple.com/billing" rel="noopener">Apple Billing and Subscriptions Support</a>
+<section class="texts" id="three-texts" aria-labelledby="h-texts">
+  <div class="pin">
+    <h2 id="h-texts">One recording, three&nbsp;texts</h2>
+    <div class="sheet">
+      <div class="tabs" role="tablist" aria-label="Which text to show">
+        <i class="mark" aria-hidden="true"></i>
+        <button type="button" role="tab" id="tab-original" aria-controls="text-original" aria-selected="true">Original</button>
+        <button type="button" role="tab" id="tab-translation" aria-controls="text-translation" aria-selected="false" tabindex="-1">Translation</button>
+        <button type="button" role="tab" id="tab-refined" aria-controls="text-refined" aria-selected="false" tabindex="-1">Refined</button>
       </div>
-    </section>
+      <div class="leaves">
+        <div class="leaf on" id="text-original">
+          <h3>Original</h3>
+          <p class="body" lang="fr">Personne ne s’en occupe depuis 15&nbsp;ans. Un matin de février, une voisine s’arrête devant la grille et remarque un cerisier en fleur au milieu des déchets. Elle en parle à la boulangerie, et trois personnes lui répondent qu’elles y&nbsp;pensaient aussi.</p>
+          <p class="about">What was said, in the language it was said in, with time marks when you want them.</p>
+        </div>
+        <div class="leaf" id="text-translation">
+          <h3>Translation</h3>
+          <p class="body">No one has taken care of it for 15&nbsp;years. One February morning, a neighbor stops in front of the gate and notices a blossoming cherry tree in the middle of the trash. She talks about it at the bakery, and three people answer her that they were thinking about it too.</p>
+          <p class="about">Into English, French, German, Italian or Spanish. A line that could not be translated is marked, not hidden.</p>
+        </div>
+        <div class="leaf" id="text-refined">
+          <h3>Refined</h3>
+          <p class="body">No one has looked after it for 15&nbsp;years. One February morning, a neighbor stops in front of the gate and notices a cherry tree in bloom right in the middle of the mess. She talks to the bakery, and three people tell her they’ve thought about it too.</p>
+          <p class="about">For translations into English: the same talk rewritten to read naturally, with a short summary on top. It is easier to read but can be less exact, so the other two are always there to check.</p>
+        </div>
+      </div>
+      <p class="foot">These are the app’s own results, unedited.</p>
+    </div>
+  </div>
+</section>
 
-    <footer>
-      Last updated: May 22, 2026
-    </footer>
-  </main>
+<section class="garden" id="privacy" aria-labelledby="h-privacy">
+  <div class="outside">
+    <h2 id="h-privacy">Your recording goes where you&nbsp;decide</h2>
+    <fieldset class="choice">
+      <legend class="sr">Where the recording is transcribed</legend>
+      <label class="opt"><input type="radio" name="where" value="device" checked><span class="opt-name">On this device</span><span class="opt-text">Whisper runs on your iPhone or&nbsp;Mac. The audio never leaves&nbsp;it.</span></label>
+      <label class="opt"><input type="radio" name="where" value="openai"><span class="opt-name">With your OpenAI&nbsp;key</span><span class="opt-text">Audio and text go straight from your device to OpenAI, with your own key, and OpenAI bills you. There is no server of ours in between.</span></label>
+    </fieldset>
+    <div class="house" aria-hidden="true"><img src="img/house.svg" width="280" height="184" alt=""><span>OpenAI</span></div>
+  </div>
+  <div class="wall" aria-hidden="true"><i class="run"></i><i class="gate"><b></b><b></b></i><i class="run"></i></div>
+  <div class="inside">
+    <canvas class="trees" aria-hidden="true"></canvas>
+    <img class="table" src="img/table.svg" width="168" height="168" alt="" loading="lazy">
+    <div class="phone" aria-hidden="true"><i></i><svg class="still" viewBox="0 0 210 432" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="5.2" stroke-linejoin="round"><path d="M29.0 374.0L31.6 372.6L34.2 369.6L36.8 368.7L39.4 372.8L42.0 380.3L44.6 384.7L47.2 383.1L49.8 376.7L52.4 369.0L55.0 364.3L57.6 364.9L60.2 370.4L62.8 377.4L65.4 382.3L68.0 382.6L70.6 378.3L73.2 371.9L75.8 366.6L78.4 365.3L81.0 368.6L83.6 375.1L86.2 381.3L88.8 383.9L91.4 381.1L94.0 374.1L96.6 366.5L99.2 362.6L101.8 364.8L104.4 372.4L107.0 381.2L109.6 386.3L112.2 384.7L114.8 377.3L117.4 368.1L120.0 362.4L122.6 363.2L125.2 369.7L127.8 377.8L130.4 383.0L133.0 382.8L135.6 378.1L138.2 372.3L140.8 368.7L143.4 368.8L146.0 371.4L148.6 374.4L151.5 375.7L154.3 375.0L156.6 373.2L158.5 371.1L160.2 369.1L161.8 367.2L163.5 365.3L165.4 363.5L167.4 361.6L169.2 359.2L169.9 356.4L168.8 353.6L166.4 351.0L164.3 348.4L164.0 345.8L166.1 343.2L169.8 340.6L172.7 338.0L173.1 335.4L170.7 332.8L166.8 330.2L163.7 327.6L163.1 325.0L165.2 322.4L168.4 319.8L171.0 317.2L171.6 314.6L170.3 312.0L168.1 309.4L166.2 306.8L165.6 304.2L166.2 301.6L167.7 299.0L169.3 296.4L170.4 293.8L170.3 291.2L168.9 288.6L166.4 286.0L164.1 283.4L163.6 280.8L165.8 278.2L170.1 275.6L174.2 273.0L175.4 270.4L172.3 267.8L166.0 265.2L159.8 262.6L157.6 260.0L161.2 257.4L169.0 254.8L176.8 252.2L179.9 249.6L176.6 247.0L168.4 244.4L160.1 241.8L156.3 239.2L158.8 236.6L166.2 234.0L174.1 231.4L178.3 228.8L176.8 226.2L170.8 223.6L163.7 221.0L159.2 218.4L159.6 215.8L164.3 213.2L171.0 210.6L176.0 208.0L176.8 205.4L172.8 202.8L166.0 200.2L160.0 197.6L158.0 195.0L161.5 192.4L168.9 189.8L176.2 187.2L179.2 184.6L176.2 182.0L168.5 179.4L160.5 176.8L156.6 174.2L158.9 171.6L166.1 169.0L173.9 166.4L177.9 163.8L176.4 161.2L170.7 158.6L164.3 156.0L160.9 153.4L161.7 150.8L165.5 148.2L169.7 145.6L172.0 143.0L171.8 140.4L169.8 137.8L167.4 135.2L166.0 132.7L165.8 130.2L166.5 127.6L167.5 124.8L168.2 122.0L168.3 119.3L167.2 116.8L165.1 114.7L162.4 112.9L160.3 111.1L159.5 108.7L160.4 105.5L161.8 101.7L162.3 98.2L160.6 96.0L156.8 95.4L152.1 95.7L148.4 95.7L146.7 93.9L147.0 90.2L147.8 85.5L147.5 81.7L145.0 80.3L141.5 80.6L138.1 81.0L135.4 80.5L133.3 79.0L131.4 77.2L129.1 75.8" stroke-linecap="round"/><path d="M85 71A63 63 0 0 0 42 134V178" stroke-dasharray="18 7 9 7 24 7 12 7"/><path d="M42 190h99M42 217h89M42 245h99M42 272h83M42 300h55" stroke-dasharray="22 7 11 7 30 7 15 7"/></g><image href="img/blossom.svg" x="68" y="34" width="74" height="74"/></svg></div>
+    <div class="plain">
+      <p class="none"><span>No account, no&nbsp;tracking,</span> <span>no&nbsp;analytics.</span></p>
+      <p>Jobs and texts are stored encrypted on your device. Your API key is kept in the Keychain. You can delete everything at any&nbsp;time.</p>
+    </div>
+  </div>
+  <canvas class="sound" aria-hidden="true"></canvas>
+  <i class="turn" aria-hidden="true"></i>
+</section>
+
+<section class="long" id="long" aria-labelledby="h-long">
+  <h2 id="h-long">Made for the long&nbsp;ones</h2>
+  <div class="measure">
+    <div class="hours">
+      <figure class="len demo"><div class="wood"><canvas aria-hidden="true"></canvas></div><figcaption>This demo, 11&nbsp;minutes</figcaption></figure>
+      <figure class="len lecture"><div class="wood"><canvas aria-hidden="true"></canvas></div><figcaption>A lecture, 1&nbsp;hour</figcaption></figure>
+      <figure class="len longest"><div class="wood"><canvas aria-hidden="true"></canvas><i class="graft" aria-hidden="true"></i></div><figcaption>The longest recording the app makes, 8&nbsp;hours</figcaption></figure>
+      <ol class="scale" aria-hidden="true"><li>1</li><li>2</li><li>3</li><li>4</li><li>5</li><li>6</li><li>7</li><li>8&nbsp;hours</li></ol>
+      <p class="bring">Record for up to 8&nbsp;hours, <span>or bring a&nbsp;file.</span></p>
+      <p class="goes-on">If a job is interrupted, it goes on where it stopped and keeps the finished&nbsp;parts.</p>
+    </div>
+    <div class="folder">
+      <canvas class="trained" aria-hidden="true"></canvas>
+      <p>Import a whole folder, up to 200&nbsp;files at a&nbsp;time. They run in order, and you can export all the texts&nbsp;together.</p>
+    </div>
+  </div>
+</section>
+
+<section class="same" id="app" aria-labelledby="h-same">
+  <h2 id="h-same">The same app on iPhone and&nbsp;Mac</h2>
+  <div class="stage">
+    <div class="desk"><div class="mac"><div class="glass"><span class="shot" data-v="refined"><img src="img/mac-refined.jpg" srcset="img/mac-refined-1400.jpg 1400w, img/mac-refined.jpg 2000w" sizes="(min-width: 900px) 65vw, 209vw" width="2000" height="1250" loading="lazy" decoding="async" alt="The refined text of a talk on the Mac: the list of finished recordings on the left, and on the right a summary with the text under it."></span><span class="shot" data-v="translation"><img src="img/mac-translation.jpg" srcset="img/mac-translation-1400.jpg 1400w, img/mac-translation.jpg 2000w" sizes="(min-width: 900px) 65vw, 209vw" width="2000" height="1250" loading="lazy" decoding="async" alt="The English translation of the talk on the Mac, with the switch for time marks above it."></span><span class="shot" data-v="running"><img src="img/mac-running.jpg" srcset="img/mac-running-1400.jpg 1400w, img/mac-running.jpg 2000w" sizes="(min-width: 900px) 65vw, 209vw" width="2000" height="1250" loading="lazy" decoding="async" alt="A job on the Mac: 41 percent done, about 18 minutes left, 49 minutes of 1 hour and 24 minutes transcribed, on this Mac."></span><span class="shot" data-v="folder"><img src="img/mac-folder.jpg" srcset="img/mac-folder-1400.jpg 1400w, img/mac-folder.jpg 2000w" sizes="(min-width: 900px) 65vw, 209vw" width="2000" height="1250" loading="lazy" decoding="async" alt="A folder of six recordings on the Mac: two are finished, one is being transcribed, three are ready and wait their turn."></span></div></div></div>
+    <div class="iphone"><div class="glass"><span class="shot" data-v="refined"><img src="img/iphone-refined.jpg" srcset="img/iphone-refined-460.jpg 460w, img/iphone-refined.jpg 690w" sizes="(min-width: 900px) 21vw, 290px" width="690" height="1500" loading="lazy" decoding="async" alt="The refined text of the same talk on the iPhone, with the summary on top."></span><span class="shot" data-v="translation"><img src="img/iphone-translation.jpg" srcset="img/iphone-translation-460.jpg 460w, img/iphone-translation.jpg 690w" sizes="(min-width: 900px) 21vw, 290px" width="690" height="1500" loading="lazy" decoding="async" alt="The English translation of the same talk on the iPhone."></span><span class="shot" data-v="running"><img src="img/iphone-running.jpg" srcset="img/iphone-running-460.jpg 460w, img/iphone-running.jpg 690w" sizes="(min-width: 900px) 21vw, 290px" width="690" height="1500" loading="lazy" decoding="async" alt="The same kind of job on the iPhone: 41 percent done, about 18 minutes left, on this device."></span><span class="shot" data-v="folder"><img src="img/iphone-folder.jpg" srcset="img/iphone-folder-460.jpg 460w, img/iphone-folder.jpg 690w" sizes="(min-width: 900px) 21vw, 290px" width="690" height="1500" loading="lazy" decoding="async" alt="The same folder on the iPhone: two of six finished, one being transcribed, three waiting."></span></div></div>
+    <fieldset class="table-edge">
+      <legend class="sr">What both screens show</legend>
+      <label><input type="radio" name="view" value="refined" checked><span>Refined</span></label><label><input type="radio" name="view" value="translation"><span>Translation</span></label><label><input type="radio" name="view" value="running"><span>Transcribing</span></label><label><input type="radio" name="view" value="folder"><span>A&nbsp;folder</span></label>
+    </fieldset>
+  </div>
+</section>
+
+<section class="price" id="price" aria-labelledby="h-price">
+  <h2 id="h-price">What it costs</h2>
+  <div class="hung">
+    <img class="twig" src="img/twig.svg" width="760" height="250" alt="" loading="lazy">
+    <div class="swing"><div class="label-tag">
+      <p class="big"><span>The download is free.</span> <span>Transcribing needs&nbsp;Pro:</span> <span>$1.99&nbsp;a&nbsp;month in&nbsp;the&nbsp;US,</span> <span>£1.99&nbsp;in&nbsp;the&nbsp;UK.</span></p>
+      <p>One subscription covers iPhone and&nbsp;Mac.</p>
+      <p>New subscribers who start by 31&nbsp;March&nbsp;2027 get the first 7&nbsp;days&nbsp;free. Cancel at any time in your Apple&nbsp;Account settings.</p>
+      <div class="get">
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6758269269?pt=247187&amp;ct=website&amp;mt=8"><img src="img/badge-ios.svg" width="144" height="48" alt="Download on the App Store"></a>
+        <a class="badge" href="https://apps.apple.com/app/apple-store/id6758269269?pt=247187&amp;ct=website-mac&amp;mt=8"><img src="img/badge-mac.svg" width="187" height="48" alt="Download on the Mac App Store"></a>
+      </div>
+    </div></div>
+  </div>
+  <dl class="facts">
+    <div><dt>What you need</dt><dd>An iPhone with iOS&nbsp;27, or a Mac with Apple silicon and macOS&nbsp;27.</dd></div>
+    <div><dt>Where</dt><dd>Australia, Canada, New&nbsp;Zealand, Singapore, Switzerland, the United&nbsp;Kingdom and the United&nbsp;States.</dd></div>
+    <div><dt>Languages</dt><dd>English, French, German, Italian and Spanish, spoken and translated. Refined text is in&nbsp;English.</dd></div>
+    <div><dt>Files</dt><dd>WAV, MP3, M4A, AAC, FLAC, CAF, and Ogg with Opus&nbsp;audio.</dd></div>
+  </dl>
+</section>
+
+<section class="questions" id="questions" aria-labelledby="h-questions">
+  <h2 id="h-questions">Questions</h2>
+  <div class="asked">
+    <details><summary><i aria-hidden="true"></i>Do I need an OpenAI&nbsp;key?</summary><p>No. Transcription and translation can run on your iPhone or&nbsp;Mac. The key is there if you prefer OpenAI’s&nbsp;models.</p></details>
+    <details><summary><i aria-hidden="true"></i>How accurate is&nbsp;it?</summary><p>It can make mistakes, above all with noise or several people talking at once. Check anything important against the&nbsp;recording.</p></details>
+    <details><summary><i aria-hidden="true"></i>What does the refined text&nbsp;need?</summary><p>On your device it needs Apple&nbsp;Intelligence. You can also turn it&nbsp;off.</p></details>
+    <details><summary><i aria-hidden="true"></i>Is there an iPad&nbsp;version?</summary><p>There is no iPad version. The app is designed for iPhone and&nbsp;Mac.</p></details>
+    <details><summary><i aria-hidden="true"></i>Why isn’t it in my&nbsp;country?</summary><p>For now it is sold in the seven countries listed&nbsp;above.</p></details>
+  </div>
+</section>
+
+<section class="finale" aria-labelledby="h-finale">
+  <div class="evening">
+    <figure class="last-words">
+      <blockquote><p>“If the land disappears, <span>the&nbsp;tree will continue elsewhere.”</span></p></blockquote>
+      <figcaption>The end of the demo recording, translated on the&nbsp;device.</figcaption>
+    </figure>
+    <canvas class="finale-art" aria-hidden="true"></canvas>
+  </div>
+  <div class="next">
+    <h2 id="h-finale">Bring your next recording</h2>
+    <div class="get">
+      <a class="badge" href="https://apps.apple.com/app/apple-store/id6758269269?pt=247187&amp;ct=website&amp;mt=8"><img src="img/badge-ios.svg" width="144" height="48" alt="Download on the App Store"></a>
+      <a class="badge" href="https://apps.apple.com/app/apple-store/id6758269269?pt=247187&amp;ct=website-mac&amp;mt=8"><img src="img/badge-mac.svg" width="187" height="48" alt="Download on the Mac App Store"></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="ground">
+  <ul>
+    <li><a href="support.html">Support</a></li>
+    <li><a href="mailto:support@krisz.co.uk">support@krisz.co.uk</a></li>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li><a href="terms.html">Terms of use</a></li>
+  </ul>
+  <p>Apple, the Apple logo, iPhone and Mac are trademarks of Apple Inc., registered in the U.S. and other countries and regions. App Store and Mac App Store are service marks of Apple Inc. OpenAI and Whisper are names of OpenAI. UnlimitedTranscribe is an independent app.</p>
+</footer>
 </body>
 </html>
