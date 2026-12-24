@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kbgithubacc.github.io/unlimitedtranscribe-support/sitemap.xml
+Sitemap: https://transcribe.krisz.co.uk/sitemap.xml
