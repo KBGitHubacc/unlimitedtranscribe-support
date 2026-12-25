@@ -165,7 +165,22 @@ function finale({ art }) {
   seen(canvas, v => { on = v; if (calm.matches) return; if (!v) tryTo(() => tree.pause()); else if (k >= 1) tryTo(() => tree.play()); else if (!raf) { before = performance.now(); raf = requestAnimationFrame(frame); } }, { threshold: .25 });
 }
 
-tryTo(texts);
+/* ------------------------------------------------------------------ the key: its five petals open once, when it is seen */
+function ownKey() {
+  const box = $('.big-key'), near = new IntersectionObserver(all => {
+    if (!all.some(e => e.isIntersecting)) return; near.disconnect(); if (calm.matches) return;
+    const parts = ['place', 'twigs', 'shaft'].map(name => Object.assign(new Image(), { src: `img/key-${name}.svg`, alt: '' })), canvas = document.createElement('canvas');
+    Promise.all([import('./key-art.js'), ...parts.map(p => p.decode())]).then(([{ flower }]) => {
+      const draw = flower(5), g = canvas.getContext('2d'), open = [0, 0, 0, 0, 0]; let began = 0, heart = 0; canvas.setAttribute('aria-hidden', 'true');
+      const paint = () => { const size = Math.round(canvas.clientHeight * Math.min(2, devicePixelRatio || 1)); if (!size) return; if (canvas.width !== size) canvas.width = canvas.height = size; const k = size / 222; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, size, size); g.setTransform(k, 0, 0, k, size / 2, size / 2); draw(g, open, { roll: -Math.PI * .6, heart }); };
+      const frame = n => { began ||= n; const t = n - began; open.forEach((_, i) => { const q = clamp((t - i * 240) / 1100); open[i] = 1 - (1 - q) ** 3 + .07 * Math.sin(Math.PI * clamp(q * 1.35 - .35)); }); heart = 1 - (1 - clamp((t - 1500) / 800)) ** 3; paint(); if (t < 2500) requestAnimationFrame(frame); };
+      box.replaceChildren(...parts, canvas); paint(); addEventListener('resize', paint);
+      seen(box, on => { if (on && !began) requestAnimationFrame(frame); }, { threshold: .7 });
+    }).catch(() => {});
+  }, { rootMargin: '600px 0px' }); near.observe(box);
+}
+
+tryTo(texts); tryTo(ownKey);
 drawing.then(d => { for (const make of [player, privacy, long, finale]) tryTo(() => make(d)); });
 
 // on a phone the Mac's window is wider than the screen: it can be swiped, and scrolled with the keys
