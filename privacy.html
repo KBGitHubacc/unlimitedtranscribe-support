@@ -13,6 +13,16 @@
 <link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/literata.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
+<style>
+.paper h3 { font: 580 clamp(1.2rem, 1.05rem + .5vw, 1.6rem)/1.25 var(--display); font-stretch: 80%; margin: 1.9em 0 0; }
+.paper h3 + p, .paper h3 + ul { margin-top: .5em !important; }
+.paper ul + p { margin-top: .9em; }
+.paper table { width: 100%; max-width: 44em; border-collapse: collapse; margin-bottom: .4em; font-size: var(--small); line-height: 1.5; }
+.paper th, .paper td { padding: .75em 1em .75em 0; border-bottom: 1px solid var(--sky); text-align: left; vertical-align: top; overflow-wrap: break-word; }
+.paper td { padding-right: 0; }
+.paper tbody th { width: 40%; font-weight: 640; }
+@media (min-width: 900px) { .paper section > h2 { grid-row: 1 / span 40; } }
+</style>
 </head>
 <body class="reading">
 <a class="skip" href="#main">Skip to the content</a>
@@ -30,140 +40,140 @@
 
 <main id="main">
 <div class="band">
-  <h1>Privacy Policy</h1>
-  <p>This Privacy Policy explains how UnlimitedTranscribe handles information when you use the app.</p>
-  <p>Last updated: December 27, 2026</p>
+  <h1>UnlimitedTranscribe Privacy Policy</h1>
+  <p>Last updated 27 December 2026</p>
 </div>
 <div class="wall" aria-hidden="true"><i class="run"></i><i class="gate"><b></b><b></b></i><i class="run"></i></div>
 <div class="paper">
 <section>
-  <h2>Overview</h2>
-  <p>UnlimitedTranscribe is designed to process audio files for transcription, translation, formatting, and related workflow features. The app stores most app data locally on your device. When you choose cloud-based transcription or translation, the app sends the required content to the selected service provider so the requested feature can work.</p>
+  <p>UnlimitedTranscribe lets you record, transcribe and translate audio on iPhone and Mac. This policy covers the app, support emails and this website. The website uses no cookies or analytics tools. Its App Store links carry a label, so Apple can tell me how many visits and downloads came from the website. GitHub hosts the website and logs visitors’ IP addresses for security. Features marked version 1.4 are available from that version onwards.</p>
 </section>
 
 <section>
-  <h2>Information the App May Process</h2>
-  <p>Depending on how you use the app, UnlimitedTranscribe may process:</p>
+  <h2>Who is responsible for your information?</h2>
+  <p>Krisztian Bito is the independent developer and publisher of UnlimitedTranscribe. I am the data controller for personal information whose use I determine, including correspondence you send me for support. You can contact me at <a href="mailto:support@krisz.co.uk">support@krisz.co.uk</a>.</p>
+  <p>I do not operate a server that receives your recordings, transcripts, translations or OpenAI API key. Using the app does not give me access to those items. If you choose to email me content, I can see what you send.</p>
+</section>
+
+<section>
+  <h2>Where does your content go?</h2>
+  <table>
+    <thead><tr><th scope="col">Your choice</th><th scope="col">What leaves your device</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">On-device mode with local tools</th><td>The app sends no audio or job text to OpenAI or Apple’s cloud model.</td></tr>
+      <tr><th scope="row">On-device mode with Apple’s cloud model (version 1.4)</th><td>After you give permission, the app sends text to Apple for translation, rewriting or summarisation. The audio stays on your device.</td></tr>
+      <tr><th scope="row">OpenAI API-key mode</th><td>After you give permission, the app sends audio and relevant text directly to OpenAI using your own API key.</td></tr>
+      <tr><th scope="row">Live Text in API-key mode (version 1.4)</th><td>After you give permission, the app sends audio to OpenAI as you record, including quiet moments, with a little of the text so far. After you stop, it sends any missing audio and the text needed to finish the job.</td></tr>
+    </tbody>
+  </table>
+  <p>These choices apply to the content of your jobs. Purchases, support emails and files you export are explained separately below. The app sends this content only to provide the features you choose. I do not sell your personal information, share your recordings or text with anyone else, or use them for advertising, analytics or tracking.</p>
+</section>
+
+<section>
+  <h2>What the app handles</h2>
+  <p>Depending on the features you use, the app handles audio files, recordings, transcripts, translations, timestamps, rewritten text called Refined text, summaries and formatted documents. From version 1.4 it can also extract audio from imported videos.</p>
+  <p>The app keeps information needed to run your jobs, including file names, duration, progress, language and model choices, settings, errors and retry counts. It may also handle your OpenAI API key, technical logs and purchase or subscription status.</p>
+  <p>Recordings and text can reveal private or sensitive information about you or others. Before recording, importing or sharing content, make sure you have permission or another lawful basis to do so. Tell participants about recording and cloud processing and obtain their consent where required. Allowing the app to use your microphone or a cloud service does not give consent on anyone else’s behalf.</p>
+</section>
+
+<section>
+  <h2>Recording and importing files</h2>
+  <p>The app requests microphone access when you use Record or, from version 1.4, Live Text. It uses the microphone only during a recording session. On iPhone, recording can continue while the screen is locked or another app is in front. The system displays a recording indicator.</p>
+  <p><strong>Record.</strong> The app keeps an unsaved recording in private app storage, excluded from backup, until you save or discard it. The app does not add its own encryption before you save. Operating-system protections may still apply. Saving creates a job with an encrypted local copy. Deleting the job removes that copy.</p>
+  <p>Record does not automatically upload audio. The app sends it to OpenAI only if you start an API-key job and have allowed sending. Save Recording to Files creates a separate copy wherever you choose.</p>
+  <p><strong>Live Text (version 1.4).</strong> Unlike Record, Live Text sends audio while you speak. When you stop, the app saves the recording as a job by itself, with an encrypted local copy, and finishes its texts. Until then, the app does not add its own encryption to the recording. The next section explains what is sent and how to stop it.</p>
+  <p><strong>Importing files.</strong> Importing an audio file creates a job. From version 1.4, you can also import videos and open audio and video files from other apps. The app does not send a file’s content to a cloud service just because you import or open it. On iPhone, the app creates an encrypted copy of the audio and removes the temporary import copy. On Mac, it normally reads the original file in place and leaves it there. For videos, the app uses only the sound. It does not send the pictures or keep a copy of the video images.</p>
+</section>
+
+<section>
+  <h2>OpenAI and Live Text</h2>
+  <p>In API-key mode, called <strong>With your OpenAI key</strong> or <strong>Your OpenAI key</strong> in Settings, the app connects directly to OpenAI, a third-party AI service, using the key you supply. Your agreement with OpenAI governs your API account and charges.</p>
+  <h3>Permission and how to stop sending</h3>
+  <p>Before an API-key job first sends data, the app explains what will be sent and asks for permission. If you allow it, that also covers later jobs, but not Live Text. Live Text asks its own question before its first recording. Allowing it covers future Live Text recordings and other OpenAI jobs. If you decline either question, the job or recording does not start, nothing is sent, and the app asks again next time.</p>
+  <p>To withdraw permission, open Settings in API-key mode, go to OpenAI API key and turn off <strong>Send Audio and Text to OpenAI</strong>. A running job stops before its next request, and jobs and Live Text ask again before sending anything more. If Live Text is running, sending stops but local recording continues. Withdrawal cannot recall information already sent.</p>
+  <p><strong>Switching to on-device mode does not change jobs you have already added.</strong> Each job keeps the mode it was added with, even if you have not started it yet. Switching modes during Live Text stops live transmission, but the app can still send remaining audio and text to OpenAI after you stop recording. To prevent this, turn off <strong>Send Audio and Text to OpenAI</strong> before switching modes.</p>
+  <h3>What OpenAI receives</h3>
   <ul>
-    <li>Audio files you import, recordings you make in the app and, from version 1.4, the sound of videos you import.</li>
-    <li>Generated transcripts, translations, timestamps, and formatted output.</li>
-    <li>Job metadata such as file name, duration, processing status, progress, model selection, language selection, and error state.</li>
-    <li>App settings, including transcription model, translation options, local model choices, and workflow preferences.</li>
-    <li>Your OpenAI API key if you choose to use your own key.</li>
-    <li>Subscription and purchase state provided by Apple StoreKit.</li>
-    <li>Diagnostic information such as non-sensitive error messages, processing step identifiers, retry counts, and technical logs.</li>
+    <li>Audio in sections for transcription. The app may send a section more than once, for example if a request fails or the answer is empty or looks incomplete.</li>
+    <li>During Live Text, short sections of sound, including silence, together with up to 300 characters of the preceding transcript. While paused, no new sound is recorded or sent. On iPhone, transmission can continue with the screen locked or another app in front.</li>
+    <li>Relevant transcript and translation text for translation, checking and rewriting, and Refined text for summarisation.</li>
+    <li>Your API key to authenticate requests and bill your account, plus technical details such as model, language and request options. As with other internet connections, the service can receive connection information such as your IP address.</li>
   </ul>
+  <p>When you stop Live Text, or when you next open the app if it was interrupted, the app automatically sends any missing audio and the text needed to finish the job. On iPhone, any other API-key job that was interrupted also continues, and sends what is left, when you return to the app. The app does not ask again while permission remains in place.</p>
+  <p>With permission, the app also checks which models your key can access when you save a key, start a job or Live Text, or open Settings in API-key mode. These checks use your key without sending audio or job text.</p>
+  <p>In API-key mode, Refined text is enabled by default for translations into English. From version 1.4 this includes English speech when English is the target language. You can turn it off in Settings or, from version 1.3.1, for an individual job. In version 1.3 on the Mac, it is off until you enable it. When you update from version 1.3 or earlier, the app turns it on once for API-key jobs, including jobs you have not started, even if you had turned it off. After that, the app keeps your choice.</p>
+  <h3>API key, security and retention</h3>
+  <p>The app stores your key in Apple Keychain on your device. It uses certificate-pinned HTTPS to connect directly to OpenAI. You can remove the saved key in Settings, under OpenAI API key, in API-key mode. Removing it from the app does not revoke it in your OpenAI account.</p>
+  <p>OpenAI says it does not train its models on API content by default unless the account holder opts in. For audio transcription, its documentation currently lists no retention. For text requests, OpenAI may keep abuse-monitoring logs, which can include your text, for up to 30 days, or longer where the law requires it or where reasonably necessary to protect its services or others from harm. It may also keep encrypted cache data for up to 24 hours. If API call logging in your OpenAI account is enabled for all projects, or for the project your key belongs to, OpenAI also saves the app’s translation requests and answers there. With the setting “Enabled per call”, OpenAI’s default for new organisations, it does not.</p>
+  <p>See <a href="https://developers.openai.com/api/docs/guides/your-data/">OpenAI API data controls</a>, the <a href="https://openai.com/policies/services-agreement/">OpenAI Services Agreement</a> and the <a href="https://openai.com/policies/data-processing-addendum/">OpenAI Data Processing Addendum</a>. <a href="https://openai.com/policies/privacy-policy/">OpenAI’s Privacy Policy</a> covers your OpenAI account, not content sent through the API.</p>
 </section>
 
 <section>
-  <h2>Audio, Transcripts, and Translation Content</h2>
-  <p>Audio files, recordings and generated text may contain personal or sensitive information, also about other people. You control what you record and what files you import into the app.</p>
-  <p>If you use local transcription or local Apple system translation features, processing is designed to occur on your device or through Apple-provided system functionality, depending on the feature and operating system behavior. Refined text is then written by Apple Intelligence on your device; from version 1.4 it is off until you turn it on. If, from version 1.4, you choose Apple's cloud model for a job, its Translation and Refined text are made on Apple's servers instead. The job's text then goes to Apple, only after you allow it, as described in “Text Sent to Apple's Cloud Model” below.</p>
-  <p>If you use OpenAI-powered transcription and translation with your own API key, the app sends the content described in “Data Sent to OpenAI, a Third-Party AI Service” below to OpenAI, and only after you allow it.</p>
+  <h2>Apple translation and Apple Intelligence</h2>
+  <p>Local transcription and translation use on-device models or Apple system features available on your device. Local Refined text uses Apple Intelligence on your device. From version 1.4, local Refined text is off until you enable it.</p>
+  <h3>Apple’s optional cloud model (version 1.4)</h3>
+  <p>On supported devices and in supported regions, you can choose Apple’s Private Cloud Compute for translation and Refined text within on-device mode. The app does not select this option automatically or use it as a fallback.</p>
+  <p>Before the first request, the app asks <strong>Send Text to Apple?</strong> If you allow it, that also covers later jobs using this model. To withdraw permission in on-device mode, open Settings, then More Settings, then Translation and turn off <strong>Send Text to Apple</strong>. In Expert view, Translation is directly under Settings. A running job stops sending further text. The app asks again before future transfers. Previously sent text cannot be recalled.</p>
+  <p>The app sends portions of the transcript and instructions for translation or rewriting through Apple’s system software. When Refined text is on, it also sends the finished Refined text, in portions, to prepare its summary. It does not send audio to Apple’s cloud model. Refined text is on by default for these jobs when English is the target language, including English-to-English jobs. You can disable it in Settings or for an individual job.</p>
+  <p>Sending begins when you start a job with this model or request Refined text later. Failed requests may be retried. If you are offline or reach Apple’s daily limit, the job waits and can resume automatically while the app is open.</p>
+  <p>Apple says Private Cloud Compute uses request content only to fulfil the request and does not retain it or make it accessible to Apple. Apple may collect limited technical information, such as request size, features used and processing time. Apple says this includes nothing about the content and is not linked to your Apple Account. If you share Device Analytics with Apple, it may also learn general trends, including about the content processed, without collecting any one person’s data or content. See <a href="https://www.apple.com/legal/privacy/data/en/intelligence-engine/">Apple Intelligence &amp; Privacy</a>.</p>
 </section>
 
 <section>
-  <h2>Recording</h2>
-  <p>If you use the Record button or, from version 1.4, the Live Text button, the app asks for access to the microphone, and uses it only while a recording is open. A recording made with the Record button is kept on your device, in the app’s private storage and excluded from backup, until you save it or discard it. Until a recording is saved, the app does not encrypt it. Saving it makes a job and keeps an encrypted copy on your device only; deleting the job deletes the recording. The app does not send a recording made with the Record button anywhere by itself: it is handled like any audio file you import, so it leaves your device only if you start a job in API-key mode and allow the app to send it to OpenAI, as described below. “Save Recording to Files” makes an audio copy that you choose where to put; the copy is not encrypted and the app does not remove it. On the iPhone, a recording can go on while the screen is locked or another app is in front, and the system shows its recording indicator.</p>
-  <p>Live Text, from version 1.4, is different: a recording made with it does leave your device while it is being made. The app sends its sound to OpenAI while you record, after you allow it. When you stop, the app saves the recording as a job and finishes its texts by itself. “Live Text” in the next section says exactly what is sent and when.</p>
+  <h2>Protection by third parties</h2>
+  <p>OpenAI and Apple process the information described above under their own terms, which protect it at least as well as this policy does.</p>
 </section>
 
 <section>
-  <h2>Data Sent to OpenAI, a Third-Party AI Service</h2>
-  <p>UnlimitedTranscribe has two modes. A job in on-device mode sends nothing to OpenAI: transcription runs on your device, and so do translation and Refined text, unless, from version 1.4, you choose Apple's cloud model for them. In API-key mode, the app uses OpenAI (OpenAI, L.L.C.), a third-party AI service, with the OpenAI API key you provide.</p>
-  <p><strong>Your permission comes first.</strong> Before a job in API-key mode sends anything to OpenAI, the app shows what will be sent and to whom, and asks for your permission. Nothing is sent until you allow it. Your answer counts for later jobs too. You can withdraw your permission at any time in Settings, under OpenAI API key, with the “Send Audio and Text to OpenAI” switch, which is shown in API-key mode; jobs and Live Text then ask again before sending anything. If Live Text is running, it stops sending, and the recording goes on. What was already sent can't be taken back.</p>
-  <p><strong>Live Text, from version 1.4.</strong> With the Live Text button in API-key mode, your words appear while you speak. For this, the app sends the sound to OpenAI in short parts while you record, quiet moments included, each with up to 300 characters of the text so far. While you pause the recording, no new sound is recorded or sent. On the iPhone, sending can go on while the screen is locked or another app is in front. After you stop, the app sends, without asking again, the sound of any parts that are still missing, and the text for Translation and Refined. If Live Text was interrupted, for example because the app was closed, it does this when you next open the app.</p>
-  <p>Live Text asks its own question once, before it records anything. Allow covers all of this, your later Live Text recordings and your other OpenAI jobs. If you choose Don't Allow, nothing is recorded and nothing is sent.</p>
-  <p>A job keeps the mode it was added with, and so does a Live Text recording. If you choose on-device mode while Live Text is running, it stops sending, but after you stop the recording the app still finishes its texts with OpenAI. To prevent that, turn off “Send Audio and Text to OpenAI” before you change the mode.</p>
-  <p><strong>What is sent:</strong></p>
-  <ul>
-    <li>The audio of the job you start, in parts, and, with Live Text, the sound of your recording while you record, to transcribe it. A part can be sent more than once, for example after a connection problem.</li>
-    <li>The job's transcript and translation, to translate, check the translation and write the Refined text, and the Refined text itself, to write its summary. With Live Text, also the end of the text so far, with each part of the sound.</li>
-    <li>Your OpenAI API key, with each request, so that OpenAI can authenticate it and bill your OpenAI account.</li>
-    <li>Technical request details, such as the model name, the language setting and request options. When you save a key, start a job or Live Text, or open Settings in API-key mode, the app also asks OpenAI which models your key can use, if you have allowed sending; that request carries only your key.</li>
-  </ul>
-  <p><strong>How it is sent:</strong> directly from your device to the OpenAI API over an encrypted, certificate-pinned HTTPS connection. It does not pass through any server of the app's developer, and the developer does not receive, store or have access to your audio, your transcripts or your key.</p>
-  <p><strong>How it is used:</strong> only to carry out Live Text and the transcription, translation and Refined text of your jobs. In API-key mode, Refined text is on by default for translations into English and, from version 1.4, also for speech that is already in English when you translate into English; you can turn it off in Settings or for a single job. The app does not use this data for advertising, analytics or tracking, and the developer does not sell or share it with anyone else.</p>
-  <p><strong>How OpenAI protects it:</strong> OpenAI processes the data under its API terms and privacy policy, which protect it at least as well as this policy does. Under OpenAI's API data controls, data sent through the API is not used to train OpenAI's models unless you opt in, and OpenAI may keep request logs for up to 30 days for abuse monitoring, unless the law requires longer (some endpoints, such as audio transcription, keep none). See <a href="https://openai.com/policies/privacy-policy/">OpenAI's Privacy Policy</a> and <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI's API data controls</a>.</p>
+  <h2>Purchases and subscriptions</h2>
+  <p>Apple handles payments, subscriptions and purchase restoration through the App Store and StoreKit. The app receives purchase and entitlement information to determine which features you can use. It does not receive your full payment card number. Apple also gives me reports about sales, subscriptions and use of the app. They can include a subscriber number and a country, but not your name or email address. If you have chosen on your device to share analytics with app developers, Apple may also give me crash reports. If you test the app through TestFlight, Apple automatically gives me crash logs and usage data, and any feedback you send. If I invited you by email, I can also see your name and email address there. I use the information from Apple to keep accounts, understand how the app is doing and fix faults. Apple handles its own account and transaction records under <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
 </section>
 
 <section>
-  <h2>Text Sent to Apple's Cloud Model</h2>
-  <p>From version 1.4, in on-device mode, you can choose Apple's cloud model for the Translation and Refined text of your jobs, if your device and region support Apple Intelligence. It runs on Apple's servers; Apple calls this Private Cloud Compute. It is never chosen for you, and the app never uses it in place of another choice.</p>
-  <p><strong>Your permission comes first.</strong> Before the first job set to Apple's cloud model sends anything, the app asks “Send Text to Apple?” and says what will be sent. Nothing is sent until you allow it. Your answer counts for later jobs too. You can withdraw your permission at any time with the “Send Text to Apple” switch, which is shown in on-device mode: in Settings, open More Settings and look under Translation. With Expert view on, it is in Settings, under Translation. A running job then sends no more text, and jobs ask again before sending anything. What was already sent can't be taken back.</p>
-  <p><strong>What is sent:</strong> the job's transcript, in parts, with the app's instructions for translating or rewriting it. When Refined text is on, the finished Refined text is also sent, in parts, to write its summary. A part can be sent more than once, for example after a connection problem. The sound is never sent; it stays on your device.</p>
-  <p><strong>When it is sent:</strong> after you start a job set to this model, or ask for its Refined text later. If there is no internet, or Apple's daily limit is reached, the job waits and goes on by itself while the app is open.</p>
-  <p><strong>How it is sent:</strong> from your device to Apple, through Apple's own system software. It does not pass through any server of the app's developer, and the developer does not receive, store or have access to it.</p>
-  <p><strong>How it is used:</strong> only to translate the job and write its Refined text. For these jobs, Refined text is on by default when you translate into English, also for speech that is already in English; you can turn it off in Settings or for a single job.</p>
-  <p><strong>How Apple protects it:</strong> Apple processes the text under its own terms and privacy policy, which protect it at least as well as this policy does. Apple says that the text is used only to answer the request, and is not stored or made accessible to Apple. Apple also says that it may collect limited information about a request, such as its approximate size, the features used and how long it took, but nothing about its content, and that this is not linked to your Apple Account. If you have chosen to share Device Analytics with Apple, Apple says that it may also learn general trends from many users, including about content, without collecting any one person's data or content. See <a href="https://www.apple.com/legal/privacy/data/en/intelligence-engine/">Apple Intelligence &amp; Privacy</a>.</p>
+  <h2>Local storage, exports and deletion</h2>
+  <p>The app stores jobs, generated text, settings, downloaded models, records of your OpenAI usage and of imported folders, logs, crash reports and working files on your device. It encrypts your jobs, texts, logs and its own copies of audio, and excludes them from backup. Settings, unsaved recordings and some working files do not have the app’s own encryption. The app keeps jobs, their texts and its own copies of audio until you delete them. It is designed to remove temporary processing files when a job succeeds or you delete the related data.</p>
+  <p>Deleting a job removes its texts, its working files and the app’s own copy of its audio. Records of your OpenAI usage and of imported folders stay. <strong>Delete All Local Data</strong>, in Settings under Storage, removes these too, with all jobs, unsaved recordings, logs, crash reports and your saved API key. It does not remove your settings, permission choices, downloaded models or subscription.</p>
+  <p>Deleting the app from an iPhone removes its files, but Keychain entries may remain. On a Mac, moving the app to the Trash can leave its data behind. To clear your data and API key, use Delete All Local Data before you remove the app.</p>
+  <p>The app does not add encryption to exported recordings, texts or logs, or, from version 1.4, to Word documents and subtitle files. Protection depends on where you save or share them. A folder you select may sync to a cloud service. Deleting a job does not delete original files, exported copies, files held by recipients or information already retained by a service provider. You must manage those copies separately.</p>
 </section>
 
 <section>
-  <h2>OpenAI API Key</h2>
-  <p>If you provide your own OpenAI API key, the app stores it in Apple Keychain on your device using device-protected Keychain storage. The app uses the key only to make the OpenAI API requests that its features need and that you have allowed.</p>
-  <p>Do not send your API key to support. You can remove your saved API key from the app settings where available.</p>
+  <h2>Diagnostics and support emails</h2>
+  <p>The app keeps encrypted logs on your device, normally for up to 14 days, with timestamps, processing steps, retries and error information. It never sends them to me by itself. Logs are designed to exclude API keys, full transcripts, private audio and other sensitive content. An exported log can include recent crash reports. Review any log before sending it.</p>
+  <p>If you email me, I receive your email address, any name you provide, your message and attachments. I use these to respond, investigate issues, handle privacy requests and keep records needed to resolve disputes or meet legal obligations. Email providers process correspondence to deliver and store it.</p>
+  <p>Please send only what is necessary. Use a short, anonymised example where possible. Do not send API keys, passwords or confidential recordings.</p>
+  <p>I keep support correspondence for as long as it may be needed for your enquiry, related follow-up, disputes or legal record-keeping. There is no fixed period. You can ask me to delete it sooner.</p>
 </section>
 
 <section>
-  <h2>Third-Party Services</h2>
-  <p>UnlimitedTranscribe may interact with the following third-party or platform services:</p>
-  <ul>
-    <li><strong>OpenAI:</strong> Used only in API-key mode, after you allow it, for Live Text (from version 1.4), transcription, translation, translation checks, Refined text and model lookup. What is sent, how and why is described in “Data Sent to OpenAI, a Third-Party AI Service” above. OpenAI's handling of that data is governed by OpenAI's own terms and privacy policy.</li>
-    <li><strong>Apple:</strong> Used for App Store distribution, StoreKit purchases, subscription management, purchase restoration, and Apple platform features. Apple may process purchase and device-related information according to Apple's privacy policies.</li>
-    <li><strong>Apple Translation and local system services:</strong> Some app versions may use Apple system translation or local platform capabilities where available.</li>
-    <li><strong>Apple's cloud model (Private Cloud Compute):</strong> From version 1.4, used only for jobs in on-device mode that you set to it, after you allow it, for translation and Refined text. See “Text Sent to Apple's Cloud Model” above.</li>
-  </ul>
+  <h2>Legal grounds and international processing</h2>
+  <p>Where UK data protection law applies, I rely on my legitimate interests in answering enquiries, understanding sales and use of the app, diagnosing faults and maintaining a secure, reliable app, provided your interests and rights do not override mine. I rely on performance of a contract where processing is necessary to provide a service you have purchased, and on legal obligations where I must respond to rights requests or keep required records. Where processing relies on consent, you can withdraw it at any time without affecting earlier lawful processing.</p>
+  <p>I, your email provider, my email provider, Apple and OpenAI may handle information outside your country. The locations and protections for services you use directly depend on the provider and your account settings. Contact me if you want to know where your support emails are stored and how they are protected there.</p>
 </section>
 
 <section>
-  <h2>Purchases and Subscriptions</h2>
-  <p>Purchases and subscriptions are handled by Apple through the App Store and StoreKit. UnlimitedTranscribe receives purchase and entitlement information from Apple so the app can determine whether subscription access or purchased features are available.</p>
-  <p>The app does not receive your full payment card number from Apple.</p>
+  <h2>Your rights and complaints</h2>
+  <p>Depending on applicable law, you may ask me to give you access to personal information I hold about you, correct it, delete it, restrict its use or provide a portable copy.</p>
+  <p><strong>Your right to object.</strong> Where I use your information because of my legitimate interests, you may object at any time for reasons related to your circumstances.</p>
+  <p>Email <a href="mailto:support@krisz.co.uk">support@krisz.co.uk</a> to exercise a right or make a privacy complaint. Please explain what happened and what you would like me to do. I may ask for information reasonably needed to verify your identity. I will investigate and respond within the applicable legal time limits.</p>
+  <p>I cannot remotely view, retrieve or erase files stored only on your device. For records independently controlled by Apple or OpenAI, you may need to contact the provider directly.</p>
+  <p>You can also complain to the relevant data protection authority, including the <a href="https://ico.org.uk/make-a-complaint/data-protection-complaints/">ICO</a>, the UK regulator, where UK law applies, or the authority in your country.</p>
 </section>
 
 <section>
-  <h2>Local Storage and Security</h2>
-  <p>UnlimitedTranscribe stores app data such as jobs, transcripts, settings, temporary artifacts, logs, billing metadata, and local model state on your device. The app uses Apple platform security features, including Keychain for API keys and app-managed encryption for sensitive local artifacts where supported by the app.</p>
-  <p>Temporary processing files may be created during transcription. The app is designed to clean up temporary files after successful processing or when you delete related data.</p>
-  <p>From version 1.4, you can open audio and video files from other apps in UnlimitedTranscribe. Such a file becomes a new job, and nothing is sent until you start that job. On the iPhone, the system gives the app a copy of the file; the app keeps its own encrypted copy and removes the one it was given. On the Mac, the app normally reads your own file where it is, and never deletes it. From a video, only the sound is used; the picture is not sent, and the app keeps no copy of it.</p>
-  <p>Texts you share or save, including the Word and subtitle files from version 1.4, are not encrypted. The app cannot delete them from the place where you put them.</p>
+  <h2>Children</h2>
+  <p>UnlimitedTranscribe is not intended for children under 13. I do not knowingly collect personal information from children under 13. If you believe a child has sent me personal information, please contact me so I can investigate and take appropriate action.</p>
 </section>
 
 <section>
-  <h2>Diagnostics and Logs</h2>
-  <p>The app may create diagnostic logs to help identify processing failures and support troubleshooting. Logs are intended to include technical information such as timestamps, processing steps, retry attempts, and error messages.</p>
-  <p>Logs are not intended to include API keys, full transcript content, private audio, or other sensitive user content. If you contact support, avoid sending sensitive files or text unless required for troubleshooting and only share the minimum necessary information.</p>
-</section>
-
-<section>
-  <h2>Data Retention</h2>
-  <p>Data stored locally remains on your device until you delete it, remove the app, clear app data, or the app deletes temporary files as part of normal cleanup. OpenAI, Apple, and other service providers may retain data according to their own policies when their services are used.</p>
-</section>
-
-<section>
-  <h2>Data Deletion</h2>
-  <p>You can delete jobs, transcripts, generated outputs, temporary files, and your saved OpenAI API key using the app controls where available. You can also remove the app from your device to delete app-local data managed by the operating system.</p>
-  <p>For help with deletion or privacy questions, contact <a href="mailto:support@krisz.co.uk">support@krisz.co.uk</a>.</p>
-</section>
-
-<section>
-  <h2>Children's Privacy</h2>
-  <p>UnlimitedTranscribe is not intended for children under 13. The app does not knowingly collect personal information from children.</p>
-</section>
-
-<section>
-  <h2>International Use</h2>
-  <p>If you use cloud-based services such as OpenAI or Apple services, information may be processed in countries other than your country of residence, subject to those providers' policies and legal requirements.</p>
-</section>
-
-<section>
-  <h2>Changes to This Policy</h2>
-  <p>This Privacy Policy may be updated from time to time. The updated version will be posted on this page with a new “Last updated” date.</p>
+  <h2>Changes to this policy</h2>
+  <p>I will publish updates on this page and change the date at the top. If a new version of the app would send your content somewhere new, the app will ask for your permission first.</p>
 </section>
 
 <section>
   <h2>Contact</h2>
-  <p>For privacy questions or support, contact <a href="mailto:support@krisz.co.uk">support@krisz.co.uk</a>.</p>
+  <p>Krisztian Bito, independent developer of UnlimitedTranscribe<br>
+  <a href="mailto:support@krisz.co.uk">Support and privacy enquiries</a> · support@krisz.co.uk</p>
 </section>
 </div>
 </main>
